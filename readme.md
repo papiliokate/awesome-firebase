@@ -191,6 +191,8 @@ Translations: [🇬🇧 en](readme.md) · [🇰🇷 ko](readme-ko.md) · [🇷�
 - 📹 [Firebase Live 2020](https://www.youtube.com/playlist?list=PLl-K7zZEsYLnw0-bXz2f9zo6745VQ_2ep) - Firebase Live is a web series for app developers consisting of talks, tips, and technical tutorials aimed at increasing their productivity, knowledge, and collaboration.
 - 📹 [Firebase Summit 2020](https://goo.gle/firebasesummit2020) - All Firebase talks @ the Firebase Summit 2020.
 - 🔧 [Dynaboard](https://dynaboard.com) - Generate low-code web apps from Firebase using AI.
+- - [Next.js Gamified Starter](https://github.com/oops-games-llc/nextjs-gamified-starter) - A free Next.js 14 SaaS boilerplate with Firebase Auth and gamified bot-protection built-in.
+- 
 
 <!-- END content -->
 
